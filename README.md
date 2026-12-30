@@ -13,3 +13,10 @@ JoJoの奇妙な冒険 第6部「ストーンオーシャン」の登場人物�
 
 HTML / CSS / JavaScript（フレームワークなし）
 
+## デモ
+
+https://toukanno.github.io/pucci-fansite/
+
+## ライセンス
+
+[MIT License](LICENSE)
